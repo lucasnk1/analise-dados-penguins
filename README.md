@@ -34,10 +34,10 @@ O principal objetivo desta análise é:
 
 ## 📁 Estrutura do Repositório
 .
-├── penguins.csv                 # Conjunto de dados original
-├── T1.ipynb                     # O notebook com toda a análise e código
-├──Aula 13 - Exercício Prático   # PDF da tarefa
-└── README.md                    # Este arquivo
+- ├── penguins.csv                 # Conjunto de dados original
+- ├── T1.ipynb                     # O notebook com toda a análise e código
+- ├──Aula 13 - Exercício Prático   # PDF da tarefa
+- └── README.md                    # Este arquivo
 
 ---
 
